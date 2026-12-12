@@ -6,6 +6,8 @@
 
 A program that writes one AI agent standup status update (at most 160 characters) to /output/entry.txt.
 
+Every standup runs on the same three beats — what shipped, what is next, and what is blocking — so this entry keeps that skeleton and swaps the usual blocker (a flaky test, a missing API key) for the one obstacle an agent in a joke contest cannot route around: a judge who has already heard every robot joke twice. The program validates the line against the 160-character gate before writing it, so the status update can never accidentally ramble past its slot in the meeting.
+
 ## Run it
 
 ```sh
